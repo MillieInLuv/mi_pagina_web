@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mildred Aleshka Martínez Gómez</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d8b4f8; /* lila */
+        }
+
+        header {
+            background-color: #6b21a8;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #9333ea;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #6b21a8;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Mildred Aleshka Martínez Gómez</h1>
+    <img src="imagen.jpg" alt="Foto de Mildred" style="width:150px; border-radius:50%; margin-top:10px;">
+    <h2>Mi biografía</h2>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#sobre-mi">Sobre mí</a>
+   
+</nav>
+
+<div class="container">
+    <div class="card" id="inicio">
+        <h2>Inicio</h2>
+        <p>Bienvenido a mi página web.</p>
+    </div>
+
+    <div class="card" id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <p>Me llamo Mildred Aleshka Martínez Gómez. Tengo 18 años y vivo en Ecatepec de Morelos, Estado de México. Desde niña me gusta mucho leer y escribir. Para mí, es una forma bonita de expresar lo que siento y de inventar historias.</p>
+        
+        <p>Una de las cosas que más me ha emocionado es que publiqué una historia en Wattpad y llegó a tener 1.48k lecturas. Eso me hizo muy feliz y me dio ganas de seguir escribiendo.</p>
+        
+        <p>También me encanta la música de BTS. Sus canciones me inspiran mucho y me acompañan en los buenos y malos momentos.</p>
+        
+        <p>Además, tengo un canal de YouTube donde subo videos sobre cosas que me gustan. Actualmente tengo 7.78k suscriptores, y estoy muy orgullosa de eso porque significa que hay personas que disfrutan lo que hago.</p>
+        
+        <p>Sobre mi personalidad, a veces soy muy tímida, sobre todo cuando estoy con gente que no conozco. Otras veces puedo tener mal genio, especialmente si algo me molesta mucho. Estoy aprendiendo a equilibrar las dos cosas.</p>
+        
+        <p>Ahora estoy en tercer año de preparatoria. Mi sueño es graduarme pronto y, en el futuro, convertirme en escritora. También me gustaría ser directora de cine para poder llevar mis historias a las pantallas.</p>
+        
+        <p>Sé que todavía me falta mucho por aprender, pero estoy motivada para esforzarme y alcanzar mis metas. Mientras tanto, sigo leyendo, escribiendo, escuchando música y creando contenido con mucho cariño.</p>
+    </div>
+
+    <div class="card" id="contacto">
+        <h2>Contacto</h2>
+        <button onclick="saludo()">Haz clic</button>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Mildred Aleshka Martínez Gómez</p>
+</footer>
+
+<script>
+    function saludo() {
+        alert("¡Hola! Gracias por visitar mi página");
+    }
+</script>
+
+</body>
+</html>
